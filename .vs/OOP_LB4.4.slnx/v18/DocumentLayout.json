@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "I:\\University\\OOP\\OOP_LB4.4\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AB8EDB7C-D336-411D-9365-8B2F1B17C5D2}|OOP_LB4.4\\OOP_LB4.4.csproj|I:\\University\\OOP\\OOP_LB4.4\\oop_lb4.4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AB8EDB7C-D336-411D-9365-8B2F1B17C5D2}|OOP_LB4.4\\OOP_LB4.4.csproj|i:\\university\\oop\\oop_lb4.4\\oop_lb4.4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AB8EDB7C-D336-411D-9365-8B2F1B17C5D2}|OOP_LB4.4\\OOP_LB4.4.csproj|solutionrelative:oop_lb4.4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AB8EDB7C-D336-411D-9365-8B2F1B17C5D2}|OOP_LB4.4\\OOP_LB4.4.csproj|I:\\University\\OOP\\OOP_LB4.4\\oop_lb4.4\\integer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AB8EDB7C-D336-411D-9365-8B2F1B17C5D2}|OOP_LB4.4\\OOP_LB4.4.csproj|solutionrelative:oop_lb4.4\\integer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{AB8EDB7C-D336-411D-9365-8B2F1B17C5D2}|OOP_LB4.4\\OOP_LB4.4.csproj|I:\\University\\OOP\\OOP_LB4.4\\oop_lb4.4\\decimal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AB8EDB7C-D336-411D-9365-8B2F1B17C5D2}|OOP_LB4.4\\OOP_LB4.4.csproj|solutionrelative:oop_lb4.4\\decimal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB8EDB7C-D336-411D-9365-8B2F1B17C5D2}|OOP_LB4.4\\OOP_LB4.4.csproj|i:\\university\\oop\\oop_lb4.4\\oop_lb4.4\\binary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AB8EDB7C-D336-411D-9365-8B2F1B17C5D2}|OOP_LB4.4\\OOP_LB4.4.csproj|I:\\University\\OOP\\OOP_LB4.4\\oop_lb4.4\\binary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AB8EDB7C-D336-411D-9365-8B2F1B17C5D2}|OOP_LB4.4\\OOP_LB4.4.csproj|solutionrelative:oop_lb4.4\\binary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB8EDB7C-D336-411D-9365-8B2F1B17C5D2}|OOP_LB4.4\\OOP_LB4.4.csproj|I:\\University\\OOP\\OOP_LB4.4\\oop_lb4.4\\integer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB8EDB7C-D336-411D-9365-8B2F1B17C5D2}|OOP_LB4.4\\OOP_LB4.4.csproj|solutionrelative:oop_lb4.4\\integer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,39 +30,39 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Integer.cs",
               "DocumentMoniker": "I:\\University\\OOP\\OOP_LB4.4\\OOP_LB4.4\\Integer.cs",
               "RelativeDocumentMoniker": "OOP_LB4.4\\Integer.cs",
               "ToolTip": "I:\\University\\OOP\\OOP_LB4.4\\OOP_LB4.4\\Integer.cs",
               "RelativeToolTip": "OOP_LB4.4\\Integer.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAowCsAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-07T20:54:45.749Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Decimal.cs",
               "DocumentMoniker": "I:\\University\\OOP\\OOP_LB4.4\\OOP_LB4.4\\Decimal.cs",
               "RelativeDocumentMoniker": "OOP_LB4.4\\Decimal.cs",
               "ToolTip": "I:\\University\\OOP\\OOP_LB4.4\\OOP_LB4.4\\Decimal.cs",
               "RelativeToolTip": "OOP_LB4.4\\Decimal.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAADgvzYAAAA1AAAAAAAAAA==",
+              "ViewState": "AgIAAEEAAAAAAAAAAAA7wAUAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-07T20:52:41.222Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "Binary.cs",
               "DocumentMoniker": "I:\\University\\OOP\\OOP_LB4.4\\OOP_LB4.4\\Binary.cs",
               "RelativeDocumentMoniker": "OOP_LB4.4\\Binary.cs",
               "ToolTip": "I:\\University\\OOP\\OOP_LB4.4\\OOP_LB4.4\\Binary.cs",
               "RelativeToolTip": "OOP_LB4.4\\Binary.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAuwFwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-07T11:51:21.274Z",
               "EditorCaption": ""
@@ -75,7 +75,7 @@
               "RelativeDocumentMoniker": "OOP_LB4.4\\Program.cs",
               "ToolTip": "I:\\University\\OOP\\OOP_LB4.4\\OOP_LB4.4\\Program.cs",
               "RelativeToolTip": "OOP_LB4.4\\Program.cs",
-              "ViewState": "AgIAADoAAAAAAAAAAAAgwAgAAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAACIAAAAAAAAAAAAqwIsAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-06T17:53:32.703Z",
               "EditorCaption": ""

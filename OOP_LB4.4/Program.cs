@@ -3,7 +3,6 @@ using System;
 using System.Text;
 using Decimal = OOP_LB4_4.Decimal;
 
-
 namespace OOP_LB4._4
 {
     internal class Program
@@ -59,6 +58,7 @@ namespace OOP_LB4._4
             Console.Write("bA / bB = "); (bA / bB).Display();
 
             Console.WriteLine();
+            Console.WriteLine();
             Console.WriteLine("=== 5. Поліморфізм через базовий клас Integer ===");
             Integer[] numbers = new Integer[]
             {
@@ -72,13 +72,20 @@ namespace OOP_LB4._4
 
             foreach (var num in numbers)
             {
-                Console.Write("Число: "); num.Display();
+                // Отримуємо назву класу об'єкта
+                string actualType = num.GetType().Name;
+
+                Console.Write($"[{actualType}] Число: ");
+                num.Display();
+
                 Console.Write("  / 4 = ");
                 var result = num.Divide(operand);
-                if (result != null) result.Display();
-                else Console.WriteLine("null (ділення на 0)");
-            }
 
+                if (result != null)
+                    result.Display();
+                else
+                    Console.WriteLine("null (ділення на 0)");
+            }
             Console.WriteLine();
             Console.WriteLine("=== 6. Оператори через базовий клас Integer ===");
             Integer iA = new Decimal(50);
